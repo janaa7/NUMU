@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+@import './fonts.css';
+@import './tokens.css';
+@import 'material-symbols/outlined.css';
+@import './shared.css';
+@import './onboarding.css';
+
+@layer base {
+  body {
+    @apply bg-numu bg-light-background font-body text-light-on-surface antialiased;
+  }
+}
+
+@utility numu-container {
+  width: 100%;
+  max-width: var(--container-7xl);
+  margin-inline: auto;
+  padding-inline: var(--spacing-page-margin);
+  @media (width >= 48rem) {
+    padding-inline: var(--spacing-gutter-xl);
+  }
+  @media (width >= 64rem) {
+    padding-inline: var(--spacing-section);
+  }
+}

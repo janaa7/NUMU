@@ -1,0 +1,12 @@
+{
+  "title": "Profile & Settings",
+  "parent": "Nour Ahmed",
+  "children": "My children",
+  "detail": "{{age}} years old • Code",
+  "view": "View code",
+  "add": "Add another child",
+  "preferences": "App preferences",
+  "notifications": "Notifications",
+  "privacy": "Privacy & security",
+  "logout": "Log out"
+}
